@@ -1,0 +1,284 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #263238;
+    line-height: 1.7;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.logo, footer h2 {
+    color: #126b52;
+    font-size: 23px;
+}
+
+.logo span, footer span {
+    color: #e8a43a;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #138568;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+    background:
+    linear-gradient(90deg, #073d35dd, #073d3533),
+    url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.subtitle, .tag {
+    color: #dba743;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: #138568;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0c624c;
+}
+
+.about {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about h2, .heading h2 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.about img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.section {
+    padding: 75px 8%;
+}
+
+.light {
+    background: #f3f8f5;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading p:last-child {
+    color: #777;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card-content span {
+    color: #138568;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.price {
+    color: #138568;
+    font-size: 17px;
+}
+
+.hotel-card .btn {
+    margin-top: 10px;
+}
+
+.booking-section {
+    padding: 75px 10%;
+    background: #f3f8f5;
+}
+
+form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 5px;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+form input:focus, form select:focus {
+    border-color: #138568;
+}
+
+.submit-btn {
+    width: 100%;
+}
+
+.result {
+    max-width: 650px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background: white;
+    border-left: 5px solid #138568;
+    border-radius: 8px;
+}
+
+.result h3 {
+    color: #138568;
+    margin-bottom: 10px;
+}
+
+.result p {
+    margin: 5px 0;
+}
+
+footer {
+    background: #103d34;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+@media(max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section, .booking-section {
+        padding: 50px 6%;
+    }
+
+    form {
+        padding: 22px;
+    }
+}
